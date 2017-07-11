@@ -1,16 +1,17 @@
-# Welcome to the Mayavi sprints at SciPy 2017
+# Mayavi sprints at SciPy 2017
 
-Welcome and thank you for participating in this sprint!  
+*Welcome and thank you for participating in this sprint!*
 
 ## Communication
 
 The #mayavi slack channel on the [SciPy 2017 slack](http://scipy2017.slack.com) is where we plan to communicate about this sprint.
 
+Please note that Prabhu will not be available after 10am on 16th but will be fully available on 15th (Saturday).
 
 ## Overview and getting started
 
 There are a variety of tasks that you can help with.  Most of the tasks require knowledge of how to use Mayavi, and the intermediate/advanced tasks often require knowledge of VTK. Learning how to
-use Mayavi is quite easy -- just go over the user guide.
+use Mayavi is quite easy -- just go over the [user guide](http://docs.enthought.com/mayavi/mayavi/).
 
 There is also a lot of material that I have put together for a [two-day workshop on Mayavi here](https://www.dropbox.com/sh/07fliwxpzw71o9z/AAA9m5cyIXIoVD9ts_I07MzUa?dl=0).   Look at the slides directory to see this if you are interested.  It is a lot of material.  
 
@@ -78,11 +79,11 @@ You should be all set with this.  You can install jupyter if you wish as follows
 
 Try this:
 
-   $ jupyter console
+    $ jupyter console
 
-   In [1]: %gui qt
-   In [2]: from mayavi import mlab
-   In [3]: mlab.test_plot3d()
+    In [1]: %gui qt
+    In [2]: from mayavi import mlab
+    In [3]: mlab.test_plot3d()
 
 This should produce a window that is interactive and usable without any
 tracebacks or exceptions.
