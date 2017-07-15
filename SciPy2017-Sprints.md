@@ -113,7 +113,7 @@ With conda you can do::
 
     $ conda create -n junk python=2
     $ conda install -c menpo vtk=6
-    $ conda install jupyter chaco kiwisolver scipy pyqt=4
+    $ conda install jupyter scipy pyqt=4
     $ pip install mayavi[app]
 
 If you run into trouble with ValueError: API 'QString' do this:
